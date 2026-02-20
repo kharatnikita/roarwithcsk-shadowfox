@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSK Official Fan Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="images/logo.avif" alt="CSK Logo">
+  </div>
+
+  <div class="menu" onclick="toggleMenu()">☰</div>
+
+  <nav>
+    <ul id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#players">Players</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#stats">Stats</a></li>
+      <li><a href="#fan">Fan Zone</a></li>
+    </ul>
+  </nav>
+
+  <button class="dark-toggle" onclick="toggleDark()">🌙</button>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>Whistle Podu! 💛</h1>
+    <p>Welcome to Chennai Super Kings Official Fan Hub</p>
+    <div id="countdown"></div>
+    <button onclick="scrollToPlayers()">View Squad</button>
+  </div>
+</section>
+
+<!-- PLAYERS -->
+<section id="players">
+  <h2>CSK Squad 2026</h2>
+  <div class="card-container">
+
+    <!-- Example Player Card (Repeat for all 12 players) -->
+    <div class="card" onclick="openModal('MS Dhoni','Wicket Keeper Batsman')">
+      <img src="images/dhoni.jpg">
+      <h3>MS Dhoni</h3>
+      <p>Wicket Keeper</p>
+    </div>
+
+    <div class="card" onclick="openModal('Ravindra Jadeja','All Rounder')">
+      <img src="images/jadeja.jpg">
+      <h3>Ravindra Jadeja</h3>
+      <p>All Rounder</p>
+    </div>
+
+    <div class="card">
+      <img src="images/ruturaj.jpg" alt="Ruturaj Gaikwad">
+      <h3>Ruturaj Gaikwad</h3>
+      <p>Batsman</p>
+    </div>
+
+    <div class="card">
+      <img src="images/deepak.jpg" alt="Deepak Chahar">
+      <h3>Deepak Chahar</h3>
+      <p>Bowler</p>
+    </div>
+
+    <div class="card">
+      <img src="images/moeen.jpg" alt="Moeen Ali">
+      <h3>Moeen Ali</h3>
+      <p>All Rounder</p>
+    </div>
+
+    <div class="card">
+      <img src="images/dube.jpg" alt="Shivam Dube">
+      <h3>Shivam Dube</h3>
+      <p>Batsman</p>
+    </div>
+
+    <div class="card">
+      <img src="images/stokes.jpg" alt="Ben Stokes">
+      <h3>Ben Stokes</h3>
+      <p>All Rounder</p>
+    </div>
+
+    <div class="card">
+      <img src="images/pathirana.jpg" alt="Matheesha Pathirana">
+      <h3>Matheesha Pathirana</h3>
+      <p>Bowler</p>
+    </div>
+
+    <div class="card">
+      <img src="images/tushar.jpg" alt="Tushar Deshpande">
+      <h3>Tushar Deshpande</h3>
+      <p>Bowler</p>
+    </div>
+
+    <div class="card">
+      <img src="images/santner.jpg" alt="Mitchell Santner">
+      <h3>Mitchell Santner</h3>
+      <p>Bowler</p>
+    </div>
+
+    <div class="card">
+      <img src="images/conway.jpg" alt="Devon Conway">
+      <h3>Devon Conway</h3>
+      <p>Batsman</p>
+    </div>
+
+    <div class="card">
+      <img src="images/rahane.jpg" alt="Ajinkya Rahane">
+      <h3>Ajinkya Rahane</h3>
+      <p>Batsman</p>
+    </div>
+   
+
+  </div>
+</section>
+
+<section id="news">
+  <h2>Latest News</h2>
+  <div class="news-box">
+    <p>🏏 Dhoni announces comeback season!</p>
+    <p>🔥 CSK wins thrilling match against MI</p>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section id="schedule">
+  <h2>Next Match Countdown</h2>
+  <p>CSK vs MI - 20 April 2026</p>
+</section>
+
+<!-- STATS -->
+<section id="stats">
+  <h2>Team Statistics</h2>
+  <div class="stats-box">
+    <div><h3 class="counter" data-target="5">0</h3><p>IPL Titles</p></div>
+    <div><h3 class="counter" data-target="130">0</h3><p>Wins</p></div>
+    <div><h3 class="counter" data-target="246">0</h3><p>Highest Score</p></div>
+  </div>
+</section>
+
+<!-- FAN -->
+<section id="fan">
+  <h2>Fan Poll</h2>
+  <p>Who is your favorite player?</p>
+  <button onclick="vote('Dhoni')">Dhoni</button>
+  <button onclick="vote('Jadeja')">Jadeja</button>
+  <p id="result"></p>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span onclick="closeModal()" class="close">&times;</span>
+    <h2 id="modalName"></h2>
+    <p id="modalRole"></p>
+  </div>
+</div>
+
+<section id="social">
+  <h2>Follow CSK</h2>
+  <div class="social-links">
+    <a href="#" class="instagram">Instagram</a>
+    <a href="#" class="twitter">Twitter</a>
+    <a href="#" class="facebook">Facebook</a>
+  </div>
+</section>
+
+<section id="comments">
+  <h2>Fan Comments</h2>
+  <textarea placeholder="Write your comment"></textarea><br>
+  <button>Post</button>
+</section>
+
+<footer>
+  © 2026 CSK Fan Hub
+</footer>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>

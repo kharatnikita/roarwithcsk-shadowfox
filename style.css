@@ -1,0 +1,279 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f4f4f4;
+  transition: 0.4s;
+}
+
+/* DARK MODE */
+body.dark {
+  background: #111;
+  color: white;
+}
+
+body.dark header {
+  background: #222;
+}
+
+body.dark .card {
+  background: #1e1e1e;
+  color: white;
+}
+
+/* HEADER */
+header {
+  background: #ffcc00;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 8%;
+  position: sticky;
+  top: 0;
+}
+
+.logo img {
+  height: 50px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: bold;
+  color: black;
+}
+
+.menu {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.dark-toggle {
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+background: url("images/hero.jpg") center/cover no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #ffcc00;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* PLAYERS */
+#players {
+  padding: 60px 8%;
+  text-align: center;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* STATS */
+#stats {
+  padding: 60px 8%;
+  background: #ffcc00;
+  text-align: center;
+}
+
+.stats-box {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+/* FAN */
+#fan {
+  padding: 60px 8%;
+  text-align: center;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  top:0; left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.7);
+  justify-content:center;
+  align-items:center;
+}
+
+.modal-content {
+  background:white;
+  padding:30px;
+  border-radius:10px;
+}
+
+.close {
+  float:right;
+  cursor:pointer;
+  font-size:22px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  nav ul {
+    display:none;
+    flex-direction:column;
+    background:#ffcc00;
+    position:absolute;
+    top:70px;
+    right:0;
+    padding:20px;
+  }
+  nav ul.active{
+    display:flex;
+  }
+  .menu{
+    display:block;
+  }
+  .stats-box{
+    flex-direction:column;
+  }
+}
+
+/* SOCIAL SECTION */
+#social {
+  padding: 60px 8%;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+#social h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.social-links a {
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  color: white;
+  transition: 0.3s;
+}
+
+/* Individual colors */
+.social-links a.instagram {
+  background: #E1306C;
+}
+
+.social-links a.twitter {
+  background: #1DA1F2;
+}
+
+.social-links a.facebook {
+  background: #1877F2;
+}
+
+.social-links a:hover {
+  transform: translateY(-5px);
+  opacity: 0.9;
+
+}
+
+/* COMMENTS SECTION */
+#comments {
+  padding: 60px 8%;
+  text-align: center;
+  background: #fff;
+}
+
+#comments h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+#comments textarea {
+  width: 100%;
+  max-width: 500px;
+  height: 120px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  resize: none;
+  outline: none;
+  font-size: 14px;
+}
+
+#comments button {
+  margin-top: 15px;
+  padding: 10px 25px;
+  background: #ffcc00;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#comments button:hover {
+  background: #e6b800;
+  transform: scale(1.05);
+}
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
